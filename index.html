@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumya U | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen">
+
+    <nav class="fixed top-0 left-0 w-full bg-slate-900/90 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <span class="text-xl font-bold tracking-wider gradient-text">SOUMYA U</span>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-slate-300 hover:text-white transition-colors">About</a>
+                    <a href="#experience" class="text-slate-300 hover:text-white transition-colors">Experience</a>
+                    <a href="#projects" class="text-slate-300 hover:text-white transition-colors">Projects</a>
+                    <a href="#skills" class="text-slate-300 hover:text-white transition-colors">Skills</a>
+                    <a href="#contact" class="text-slate-300 hover:text-white transition-colors">Contact</a>
+                </div>
+                <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 py-4 space-y-3">
+            <a href="#about" class="block text-slate-300 hover:text-white py-1">About</a>
+            <a href="#experience" class="block text-slate-300 hover:text-white py-1">Experience</a>
+            <a href="#projects" class="block text-slate-300 hover:text-white py-1">Projects</a>
+            <a href="#skills" class="block text-slate-300 hover:text-white py-1">Skills</a>
+            <a href="#contact" class="block text-slate-300 hover:text-white py-1">Contact</a>
+        </div>
+    </nav>
+
+    <section id="about" class="pt-40 pb-28 px-4 max-w-4xl mx-auto text-center space-y-8">
+        <div class="inline-block bg-indigo-500/10 text-indigo-400 px-4 py-1.5 rounded-full text-sm font-semibold border border-indigo-500/20">
+            UI/UX Designer & Frontend Developer
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+            Hi, I'm <span class="gradient-text">Soumya U</span>
+        </h1>
+        <p class="text-xl text-slate-400 leading-relaxed max-w-2xl mx-auto">
+            Passionate about UI/UX and frontend development. I specialize in designing intuitive, user-centered, and responsive web interfaces, bridging the gap between visually stunning designs and clean, functional code.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 pt-4">
+            <a href="#contact" class="gradient-bg text-white px-8 py-3.5 rounded-lg font-medium hover:opacity-90 transition-opacity shadow-lg shadow-indigo-500/20">
+                Get in Touch
+            </a>
+            <a href="https://www.linkedin.com/in/soumya-umesh-655074320/" target="_blank" rel="noopener noreferrer" class="bg-slate-800 hover:bg-slate-700 text-slate-200 px-8 py-3.5 rounded-lg font-medium transition-colors border border-slate-700 flex items-center gap-2">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 bg-slate-950/50 border-y border-slate-800/80 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Journey & <span class="gradient-text">Experience</span></h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <h3 class="text-xl font-bold flex items-center gap-3 text-indigo-400">
+                        <i class="fa-solid fa-graduation-cap"></i> Education
+                    </h3>
+                    <div class="border-l-2 border-slate-800 pl-6 ml-2 space-y-6">
+                        <div class="relative">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-indigo-500 border-4 border-slate-900"></div>
+                            <span class="text-sm text-indigo-400 font-semibold">2023 - 2027</span>
+                            <h4 class="text-lg font-bold text-white mt-1">B.E. in Computer Science and Engineering</h4>
+                            <p class="text-slate-400 text-sm">Sri Siddhartha Institute of Technology</p>
+                            <p class="text-slate-500 text-xs mt-2 font-mono">CGPA: 7.8</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-8">
+                    <h3 class="text-xl font-bold flex items-center gap-3 text-purple-400">
+                        <i class="fa-solid fa-briefcase"></i> Experience
+                    </h3>
+                    <div class="border-l-2 border-slate-800 pl-6 ml-2 space-y-6">
+                        <div class="relative">
+                            <div class="absolute -left-[31px] top-1.5 w-4 h-4 rounded-full bg-purple-500 border-4 border-slate-900"></div>
+                            <span class="text-sm text-purple-400 font-semibold">Internship</span>
+                            <h4 class="text-lg font-bold text-white mt-1">UI/UX Designer</h4>
+                            <p class="text-slate-400 text-sm">UniLink Mobile & Web UI/UX Design Project</p>
+                            <p class="text-slate-500 text-xs font-semibold">Scontinent Technologies Pvt. Ltd.</p>
+                            <ul class="list-disc list-inside text-slate-400 text-sm mt-3 space-y-2">
+                                <li>Designed responsive mobile and web interfaces using Figma.</li>
+                                <li>Created wireframes, prototypes, Auto Layouts, reusable components, and design systems.</li>
+                                <li>Applied Material Design, typography, color theory, accessibility, and collaborated with frontend implementation.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-4 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-4 text-center">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="text-slate-400 text-center mb-12 max-w-lg mx-auto">Hover over any card to reveal the project explanation and details.</p>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="relative overflow-hidden bg-slate-900/60 border border-slate-800 rounded-xl p-6 hover:border-indigo-500/50 transition-all duration-300 min-h-[220px] flex flex-col justify-between group">
+                <div class="z-10">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-2 bg-indigo-500/10 text-indigo-400 rounded-lg text-lg"><i class="fa-solid fa-heart-pulse"></i></span>
+                        <span class="text-xs text-slate-500 font-mono">Web App</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-indigo-400 transition-colors duration-300">MediBridge</h3>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-6 group-hover:opacity-0 transition-opacity duration-300 z-10">
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">UI/UX</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Database</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Web</span>
+                </div>
+                <div class="absolute inset-0 bg-slate-950/95 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out z-20">
+                    <div>
+                        <h4 class="text-md font-bold text-indigo-400 mb-2">MediBridge</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">A comprehensive healthcare platform comparing Ayurvedic and Allopathic treatments featuring structured health information architectures and accessible design interfaces.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <span class="text-[10px] bg-indigo-950 text-indigo-300 px-2 py-0.5 rounded border border-indigo-900">Ayurveda / Allopathy</span>
+                        <span class="text-[10px] bg-indigo-950 text-indigo-300 px-2 py-0.5 rounded border border-indigo-900">Information Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative overflow-hidden bg-slate-900/60 border border-slate-800 rounded-xl p-6 hover:border-purple-500/50 transition-all duration-300 min-h-[220px] flex flex-col justify-between group">
+                <div class="z-10">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-2 bg-purple-500/10 text-purple-400 rounded-lg text-lg"><i class="fa-solid fa-user-astronaut"></i></span>
+                        <span class="text-xs text-slate-500 font-mono">MERN Stack</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-purple-400 transition-colors duration-300">Women Skill Hub</h3>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-6 group-hover:opacity-0 transition-opacity duration-300 z-10">
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">React</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Node.js</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">MongoDB</span>
+                </div>
+                <div class="absolute inset-0 bg-slate-950/95 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out z-20">
+                    <div>
+                        <h4 class="text-md font-bold text-purple-400 mb-2">Women Skill Hub</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">A collaborative web portal designed with fully responsive React layouts, built-in secure user authentication, and robust backend REST APIs.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <span class="text-[10px] bg-purple-950 text-purple-300 px-2 py-0.5 rounded border border-purple-900">MERN Hub</span>
+                        <span class="text-[10px] bg-purple-950 text-purple-300 px-2 py-0.5 rounded border border-purple-900">Authentication</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative overflow-hidden bg-slate-900/60 border border-slate-800 rounded-xl p-6 hover:border-pink-500/50 transition-all duration-300 min-h-[220px] flex flex-col justify-between group">
+                <div class="z-10">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-2 bg-pink-500/10 text-pink-400 rounded-lg text-lg"><i class="fa-solid fa-landmark"></i></span>
+                        <span class="text-xs text-slate-500 font-mono">Python Django</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-pink-400 transition-colors duration-300">Civic Portal</h3>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-6 group-hover:opacity-0 transition-opacity duration-300 z-10">
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Django</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Python</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">SQL</span>
+                </div>
+                <div class="absolute inset-0 bg-slate-950/95 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out z-20">
+                    <div>
+                        <h4 class="text-md font-bold text-pink-400 mb-2">Civic Portal</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">A portal for managing citizen complaints, backed by database integrations, dynamic CRUD system functionalities, and seamless secure authentication processes.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <span class="text-[10px] bg-pink-950 text-pink-300 px-2 py-0.5 rounded border border-pink-900">CRUD System</span>
+                        <span class="text-[10px] bg-pink-950 text-pink-300 px-2 py-0.5 rounded border border-pink-900">Complaints Admin</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative overflow-hidden bg-slate-900/60 border border-slate-800 rounded-xl p-6 hover:border-emerald-500/50 transition-all duration-300 min-h-[220px] flex flex-col justify-between group">
+                <div class="z-10">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-2 bg-emerald-500/10 text-emerald-400 rounded-lg text-lg"><i class="fa-solid fa-wallet"></i></span>
+                        <span class="text-xs text-slate-500 font-mono">Vanilla JS</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors duration-300">Finance Tracker</h3>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-6 group-hover:opacity-0 transition-opacity duration-300 z-10">
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">HTML5/CSS3</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">JavaScript</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Storage</span>
+                </div>
+                <div class="absolute inset-0 bg-slate-950/95 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out z-20">
+                    <div>
+                        <h4 class="text-md font-bold text-emerald-400 mb-2">Finance Tracker</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">A clean utility tool designed to systematically trace daily income and expenses using responsive frontend structures integrated directly with Local Storage.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <span class="text-[10px] bg-emerald-950 text-emerald-300 px-2 py-0.5 rounded border border-emerald-900">Local Storage</span>
+                        <span class="text-[10px] bg-emerald-950 text-emerald-300 px-2 py-0.5 rounded border border-emerald-900">Vanilla Frontend</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative overflow-hidden bg-slate-900/60 border border-slate-800 rounded-xl p-6 hover:border-amber-500/50 transition-all duration-300 min-h-[220px] flex flex-col justify-between group">
+                <div class="z-10">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="p-2 bg-amber-500/10 text-amber-400 rounded-lg text-lg"><i class="fa-solid fa-circle-nodes"></i></span>
+                        <span class="text-xs text-slate-500 font-mono">IoT</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition-colors duration-300">Smart Reflect</h3>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-6 group-hover:opacity-0 transition-opacity duration-300 z-10">
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Arduino</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">Sensors</span>
+                    <span class="text-xs bg-slate-800 text-slate-300 px-2 py-1 rounded">C/C++</span>
+                </div>
+                <div class="absolute inset-0 bg-slate-950/95 p-6 flex flex-col justify-between opacity-0 group-hover:opacity-100 transition-all duration-300 ease-in-out z-20">
+                    <div>
+                        <h4 class="text-md font-bold text-amber-400 mb-2">Smart Reflect Mirror</h4>
+                        <p class="text-slate-300 text-xs leading-relaxed">A smart dashboard mirror combining Arduino systems, real-time DHT11 thermal trackers, and infrared physical distance modules.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5 mt-2">
+                        <span class="text-[10px] bg-amber-950 text-amber-300 px-2 py-0.5 rounded border border-amber-900">DHT11 / IR</span>
+                        <span class="text-[10px] bg-amber-950 text-amber-300 px-2 py-0.5 rounded border border-amber-900">Hardware</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 bg-slate-950/50 border-y border-slate-800/80 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">My Skills & <span class="gradient-text">Expertise</span></h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-900/50 p-6 rounded-xl border border-slate-800">
+                    <h3 class="text-lg font-semibold text-indigo-400 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-palette"></i> Design & UI/UX
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-3 py-1.5 rounded-lg text-sm">Figma</span>
+                        <span class="bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-3 py-1.5 rounded-lg text-sm">Wireframing</span>
+                        <span class="bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-3 py-1.5 rounded-lg text-sm">Prototyping</span>
+                        <span class="bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-3 py-1.5 rounded-lg text-sm">Auto Layout</span>
+                        <span class="bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 px-3 py-1.5 rounded-lg text-sm">Design Systems</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/50 p-6 rounded-xl border border-slate-800">
+                    <h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-code"></i> Engineering
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-purple-500/10 text-purple-300 border border-purple-500/20 px-3 py-1.5 rounded-lg text-sm">HTML & CSS</span>
+                        <span class="bg-purple-500/10 text-purple-300 border border-purple-500/20 px-3 py-1.5 rounded-lg text-sm">JavaScript</span>
+                        <span class="bg-purple-500/10 text-purple-300 border border-purple-500/20 px-3 py-1.5 rounded-lg text-sm">Python</span>
+                        <span class="bg-purple-500/10 text-purple-300 border border-purple-500/20 px-3 py-1.5 rounded-lg text-sm">C Language</span>
+                        <span class="bg-purple-500/10 text-purple-300 border border-purple-500/20 px-3 py-1.5 rounded-lg text-sm">MySQL</span>
+                        <span class="bg-purple-500/10 text-purple-300 border border-purple-500/20 px-3 py-1.5 rounded-lg text-sm">MongoDB</span>
+                        <span class="bg-purple-500/10 text-purple-300 border border-purple-500/20 px-3 py-1.5 rounded-lg text-sm">Node.js</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/50 p-6 rounded-xl border border-slate-800">
+                    <h3 class="text-lg font-semibold text-pink-400 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-screwdriver-wrench"></i> Workflow & Extras
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-pink-500/10 text-pink-300 border border-pink-500/20 px-3 py-1.5 rounded-lg text-sm">VS Code</span>
+                        <span class="bg-pink-500/10 text-pink-300 border border-pink-500/20 px-3 py-1.5 rounded-lg text-sm">Git</span>
+                        <span class="bg-pink-500/10 text-pink-300 border border-pink-500/20 px-3 py-1.5 rounded-lg text-sm">Arduino IoT</span>
+                        <span class="bg-pink-500/10 text-pink-300 border border-pink-500/20 px-3 py-1.5 rounded-lg text-sm">Problem Solving</span>
+                        <span class="bg-pink-500/10 text-pink-300 border border-pink-500/20 px-3 py-1.5 rounded-lg text-sm">Teamwork</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-slate-900/40 border border-slate-800/80 p-6 rounded-2xl flex flex-col md:flex-row justify-around items-center gap-6">
+                <div class="text-center">
+                    <span class="text-indigo-400 block mb-1 text-xs uppercase tracking-wider font-semibold">Web Development</span>
+                    <p class="font-bold text-white text-md">Winner, SSIT Hack</p>
+                </div>
+                <div class="w-px h-8 bg-slate-800 hidden md:block"></div>
+                <div class="text-center">
+                    <span class="text-indigo-400 block mb-1 text-xs uppercase tracking-wider font-semibold">Hackathons</span>
+                    <p class="font-bold text-white text-md">ADVAYA-2K25 & Code Bizz</p>
+                </div>
+                <div class="w-px h-8 bg-slate-800 hidden md:block"></div>
+                <div class="text-center">
+                    <span class="text-indigo-400 block mb-1 text-xs uppercase tracking-wider font-semibold">Academic Courseware</span>
+                    <p class="font-bold text-white text-md">NPTEL Cloud Computing Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 px-4 max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center">Let's <span class="gradient-text">Connect</span></h2>
+        
+        <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto bg-slate-950 p-8 rounded-2xl border border-slate-800">
+            <div class="space-y-6">
+                <h3 class="text-2xl font-bold">Contact Info</h3>
+                <p class="text-slate-400 text-sm">I'm actively looking for internships and design/frontend collaborative roles! Reach out directly or check out my socials.</p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4 text-slate-300">
+                        <span class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center border border-indigo-500/20"><i class="fa-solid fa-envelope"></i></span>
+                        <div>
+                            <span class="block text-xs text-slate-500 font-semibold uppercase">Email</span>
+                            <a href="mailto:usoumyaumesh@gmail.com" class="text-sm hover:text-white transition-colors">usoumyaumesh@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 text-slate-300">
+                        <span class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center border border-purple-500/20"><i class="fa-solid fa-phone"></i></span>
+                        <div>
+                            <span class="block text-xs text-slate-500 font-semibold uppercase">Phone</span>
+                            <a href="tel:+919380487716" class="text-sm hover:text-white transition-colors">+91 93804 87716</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 text-slate-300">
+                        <span class="w-10 h-10 rounded-lg bg-pink-500/10 text-pink-400 flex items-center justify-center border border-pink-500/20"><i class="fa-solid fa-location-dot"></i></span>
+                        <div>
+                            <span class="block text-xs text-slate-500 font-semibold uppercase">Location</span>
+                            <span class="text-sm">Tumakuru, Karnataka 572105</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <form action="mailto:usoumyaumesh@gmail.com" method="post" enctype="text/plain" class="space-y-4 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-xs text-slate-400 font-semibold mb-1">Your Name</label>
+                        <input type="text" id="name" name="name" required class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-sm text-slate-100 focus:outline-none focus:border-indigo-500 transition-colors">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-xs text-slate-400 font-semibold mb-1">Your Message</label>
+                        <textarea id="message" name="message" rows="4" required class="w-full bg-slate-900 border border-slate-800 rounded-lg px-4 py-2 text-sm text-slate-100 focus:outline-none focus:border-indigo-500 transition-colors"></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="w-full gradient-bg text-white py-2.5 rounded-lg font-medium hover:opacity-90 transition-opacity shadow-md">
+                    Send Mail
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-800 py-8 bg-slate-950 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Soumya U. Designed with UI/UX Principles & Tailwind CSS.</p>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+
+```
